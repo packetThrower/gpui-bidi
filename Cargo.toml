@@ -1,6 +1,6 @@
 [package]
 name = "gpui-bidi"
-version = "0.1.2"
+version = "0.1.3"
 edition = "2024"
 description = "Right-to-left and mixed-direction text for GPUI: correct caret, selection, and click positions over reordered glyphs, plus row layout and painting."
 license = "MIT"
@@ -14,7 +14,7 @@ categories = ["text-processing", "gui"]
 # without a window or a GPU. gpui is needed only for the thin adapter that
 # reads those pairs out of a `ShapedLine`.
 [dependencies]
-gpui = { package = "gpui-pre", version = "0.3" }
+gpui = { package = "gpui-pre", version = "0.3.16" }
 # The UAX #9 algorithm itself, for the one thing the shaper's output does not
 # reveal: a glyph's embedding LEVEL. Direction cannot be inferred from
 # (index, x) pairs at the EDGE of an embedded run — the glyph beside it belongs
